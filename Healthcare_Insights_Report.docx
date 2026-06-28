@@ -1,0 +1,71 @@
+Healthcare Operations & Revenue Risk Intelligence Platform
+Executive Business Report
+1. Business Problem and Operational Risks
+
+The hospital network faces challenges related to patient flow management, operational inefficiencies, and revenue leakage due to insurance claim rejections and delayed payments. These issues impact both patient care delivery and financial performance.
+
+Operational risks include high-risk patient visits requiring intensive resources, inefficient length of stay management, and lack of early visibility into claim outcomes. Financial risks include claim rejections, delayed payments, and revenue realization gaps.
+
+The objective of this project was to design a predictive intelligence platform that enables proactive operational planning and revenue optimization.
+
+2. System Architecture and Data Flow
+
+The system integrates patient, visit, and billing datasets into a structured SQL analytics layer. Data is extracted into Python for exploratory analysis, feature engineering, and machine learning model development.
+
+Two classification models were built to predict visit risk levels and insurance claim outcomes. These models are deployed through a FastAPI service that enables real-time predictions for hospital dashboards and internal systems.
+
+Monitoring scripts, drift detection, and governance controls ensure production readiness and long-term reliability.
+
+3. Key Insights from SQL and EDA
+
+Analysis identified variations in visit volume across departments, with certain departments showing higher operational load and longer average length of stay.
+
+Insurance providers exhibit different claim approval behaviors, influencing revenue realization ratios. High-risk visits are associated with longer stays and higher billed amounts.
+
+EDA revealed missing values in approved amounts and payment delays, highlighting data quality gaps that can impact financial reporting and model performance.
+
+Feature engineering enabled the creation of visit frequency metrics, provider rejection rates, and patient history indicators that improved predictive capability.
+
+4. Model Performance in Business Terms
+
+The Visit Risk Model predicts Low, Medium, and High risk visits, enabling hospitals to allocate resources proactively, improve care planning, and reduce operational bottlenecks.
+
+The Claim Outcome Model predicts whether claims will be Paid, Pending, or Rejected before submission. This allows finance teams to identify risky claims early and take corrective actions.
+
+Advanced models achieved strong predictive performance, improving recall for critical categories such as High Risk visits and Rejected claims.
+
+These predictions support proactive decision-making rather than reactive problem resolution.
+
+5. Financial Impact and ROI Estimation
+
+Early identification of high-risk visits enables optimized staffing and resource allocation, reducing operational costs and improving patient throughput.
+
+Predicting claim rejections allows hospitals to correct documentation before submission, reducing revenue leakage and improving approval rates.
+
+Even modest improvements in claim approval and payment timelines can significantly increase cash flow stability and overall revenue realization.
+
+The platform provides measurable ROI through reduced delays, fewer rejections, and improved operational efficiency.
+
+6. Deployment and Scaling Strategy
+
+Models are deployed via a FastAPI service that supports real-time predictions and integration with dashboards and hospital systems.
+
+The architecture supports horizontal scaling, containerization, and cloud deployment. Additional data sources such as EMR systems, lab results, and operational scheduling data can be integrated to enhance predictions.
+
+The platform is designed to support continuous monitoring, periodic retraining, and expansion across hospital locations.
+
+7. Risk Management and Compliance Plan
+
+Data validation checks ensure input quality through missing value detection, numeric range checks, and category monitoring.
+
+Drift detection mechanisms track changes in data distributions to maintain model reliability. Prediction logging provides auditability and supports regulatory requirements.
+
+The system includes documented limitations, retraining strategies, and governance guidelines to ensure safe and responsible AI usage.
+
+Models are intended to support decision-making rather than replace clinical judgment.
+
+Conclusion
+
+The Healthcare Operations & Revenue Risk Intelligence Platform demonstrates how AI can improve hospital operational planning and financial performance. By combining SQL analytics, predictive modeling, deployment, and monitoring, the system provides a scalable foundation for data-driven healthcare decision-making.
+
+The platform enables proactive risk management, improved revenue realization, and enhanced operational efficiency, positioning the hospital network for long-term digital transformation.
